@@ -1,24 +1,17 @@
-import './App.css'
-let name ="aavassigdel"
+import './App.css';
+import Navbar from './components/Navbar';
+import TextForm from './components/TextForm';
 
 function App() {
   return (
     <>
-    <nav>
-      <li>Home</li>
-       <li>about</li>
-        <li>services</li>
-         <li>contact</li>
-    </nav>
-    <div className="container">
-    <h1> my name is {name}</h1>
-    <p>my name is aavas sigdel hello how are you guys are u fine</p>
-    
-    </div>
+     
+      <Navbar title ="TextUtils" aboutText="about TextUtils"/>
+      <div className="container">
+      <TextForm heading ="Enter The text"/>
+      </div>
     </>
   );
 }
-  
-
 
 export default App;
